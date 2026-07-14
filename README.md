@@ -1,18 +1,17 @@
-# Resetas Putumayo
+# Recetas Municipio de Sibundoy Putumayo
 
-Una aplicación web simple para que las personas se contextualicen de la gastronomia del departamento del ptutumayo 
+Una colección personal de recetas que he probado y recomiendo. Organizado por categoría para fácil consulta.
 
-## Tecnologías
+## Contenido actual
 
-- HTML5
-- CSS3
+- Recetas principales del municipio de Sibundoy
 
-## Uso
+## Cómo usar
 
-1. Clona el repositorio
-2. Abre `index.html` en tu navegador
+Navega por las distintas recestas que se presentan en la página para obtener más detalles de su preparación e ingredientes
 
+## Próximos pasos
 
-## Demo
-
-#####
+- Agregar fotos a cada receta
+- Incluir información nutricional
+- Expandir sección de bebidas
